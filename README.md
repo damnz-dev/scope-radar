@@ -1,5 +1,7 @@
 # Scope Radar
 
+[![CI](https://github.com/damnz-dev/scope-radar/actions/workflows/test.yml/badge.svg)](https://github.com/damnz-dev/scope-radar/actions/workflows/test.yml)
+
 Escáner determinista y de baja cadencia para [HackerOne Opportunities](https://hackerone.com/opportunities/all/search) basado en Chrome real (`puppeteer-core`), diseñado para filtrar, puntuar y priorizar programas de bug bounty según **5 perfiles de auditor de seguridad** y enviar el ranking final a Discord (o mostrarlo localmente con `--dry-run`).
 
 ---
