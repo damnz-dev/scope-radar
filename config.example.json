@@ -1,0 +1,14 @@
+{
+  "profile": "web_api",
+  "webhookUrl": "https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN",
+  "chromePath": "",
+  "debugPort": 9223,
+  "opportunitiesUrl": "https://hackerone.com/opportunities/all/search",
+  "scrollPasses": 35,
+  "scrollDelayMs": { "min": 1800, "max": 2800 },
+  "detailDelayMs": { "min": 1500, "max": 2800 },
+  "maxDetailPages": 40,
+  "topN": 10,
+  "filters": {},
+  "scoring": {}
+}

@@ -1,0 +1,20 @@
+{
+  "name": "scope-radar",
+  "version": "1.0.0",
+  "description": "Escáner determinista de oportunidades en HackerOne con 5 perfiles de auditor de seguridad, filtros configurables y reporte en Discord.",
+  "type": "module",
+  "author": "Damnz",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/main.js",
+    "interactive": "node src/main.js --interactive",
+    "profiles": "node src/main.js --list-profiles",
+    "test": "node tests/test-engine.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^23.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
